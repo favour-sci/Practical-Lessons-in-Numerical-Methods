@@ -1,6 +1,6 @@
 **Numerical Methods with Excel**  
 
-📊 This repository contains practical examples of how *numerical methods* can be applied to real-world problems using *Microsoft Excel*.  
+This repository contains practical examples of how *numerical methods* can be applied to real-world problems using *Microsoft Excel*.  
 The goal is to bridge the gap between classroom theory and real-life client work.  
 
 
