@@ -38,4 +38,4 @@ What’s Inside
 📖 Related Article
 
 This repo complements my LinkedIn article:
-👉 Practical Lessons in Numerical Methods and Data Analysis (https://www.linkedin.com/pulse/practical-lessons-numerical-methods-excel-favour-james-xfclf)
+👉 Practical Lessons in Numerical Methods(with Excel) (https://www.linkedin.com/pulse/practical-lessons-numerical-methods-excel-favour-james-xfclf)
